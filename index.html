@@ -2,16 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <style>
       @import "./src/style.css";
     </style>
-    <title>JSDev</title>
+    <title>Ingredient Picker</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <div id="app">
+      <div class="header-bar">
+        <span class="header-title" id="header-title"></span>
+        <div class="header-actions">
+          <button id="refresh-btn" type="button">&#x21bb;</button>
+          <button id="close-btn" type="button">&#x2715;</button>
+        </div>
+      </div>
+      <div class="filter-bar">
+        <input
+          type="text"
+          id="filter-input"
+          placeholder="Search…"
+          autocomplete="off"
+          autocorrect="off"
+          spellcheck="false"
+        />
+      </div>
+      <ul id="ingredient-list"></ul>
+    </div>
 
     <script type="module">
       import "./src/index.js";
